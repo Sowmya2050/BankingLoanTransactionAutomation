@@ -1,0 +1,7 @@
+<suite name="Banking Suite">
+<test name="Loan">
+<classes>
+<class name="com.bank.tests.LoanTest"/>
+</classes>
+</test>
+</suite>

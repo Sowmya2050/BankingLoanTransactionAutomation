@@ -1,0 +1,7 @@
+com\bank\core\BaseTest.class
+com\bank\core\Config.class
+com\bank\core\Waits.class
+com\bank\pages\LoginPage.class
+com\bank\tests\LoanTest.class
+com\bank\pages\RequestLoanPage.class
+com\bank\core\DriverFactory.class
